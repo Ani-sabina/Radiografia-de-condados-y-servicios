@@ -1,12 +1,12 @@
 # Informe individual — Radiografía de condados y servicios
 
-**Autor/a:** [completar]  
-**Fecha:** [completar]  
+**Autor/a:** Ana Sabina Daza Gallardo  
+**Fecha:**   08/12/2026
 **Versión de los datos:** `datos/datos.csv`
 
 ## 1. Problema de negocio
 
-[Define la pregunta y quién usaría el informe.]
+¿Qué rangos de población, densidad y porcentaje de pobreza presentan los condados del Medio Oeste de EE. UU. y cómo se reparten entre estados y entre condados metropolitanos y no metropolitanos?
 
 ## 2. Unidad de observación y alcance
 
